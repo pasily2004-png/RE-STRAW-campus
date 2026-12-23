@@ -1,0 +1,35 @@
+{
+ "title": "RE:STRAW",
+ "masterPlan": "master_plan.jpg",
+ "zones": {
+  "forum": "Forum",
+  "site": "Grounds",
+  "adm": "Administration",
+  "res": "Research",
+  "proto": "Prototyping",
+  "dock": "Truck yard",
+  "feed": "Feedstock",
+  "hub": "Public hub",
+  "pav": "Pavilions",
+  "campus": "Campus views"
+ },
+ "admin": {
+  "floors": [
+   {
+    "id": "ground",
+    "label": "Ground",
+    "plan": "plans/adm_ground.jpg"
+   },
+   {
+    "id": "first",
+    "label": "First",
+    "plan": "plans/adm_first.jpg"
+   },
+   {
+    "id": "second",
+    "label": "Second",
+    "plan": "plans/adm_second.jpg"
+   }
+  ]
+ }
+}
