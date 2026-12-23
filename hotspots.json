@@ -1,0 +1,325 @@
+[
+ {
+  "id": "H02",
+  "zone": "forum",
+  "title": "Forum amphitheatre",
+  "text": "Octagonal steps gather around a central pool, where the campus paths meet.",
+  "kind": "outside",
+  "x": 0.4516,
+  "y": 0.4854,
+  "image": "img/H02.jpg"
+ },
+ {
+  "id": "H03",
+  "zone": "forum",
+  "title": "Forum from the north",
+  "text": "The open plaza seen from the north path, with the prototyping towers behind it.",
+  "kind": "outside",
+  "x": 0.4516,
+  "y": 0.305,
+  "image": "img/H03.jpg"
+ },
+ {
+  "id": "H04",
+  "zone": "site",
+  "title": "North gardens",
+  "text": "Planted paths lead from the north edge down into the forum.",
+  "kind": "outside",
+  "x": 0.4346,
+  "y": 0.112,
+  "image": "img/H04.jpg"
+ },
+ {
+  "id": "H22",
+  "zone": "site",
+  "title": "North parking",
+  "text": "Visitors arrive under the trees, beside the public hub.",
+  "kind": "outside",
+  "x": 0.3202,
+  "y": 0.1591,
+  "image": "img/H22.jpg"
+ },
+ {
+  "id": "H01",
+  "zone": "site",
+  "title": "South road",
+  "text": "The ring road along the southern edge of the campus.",
+  "kind": "outside",
+  "x": 0.2547,
+  "y": 0.982,
+  "image": "img/H01.jpg"
+ },
+ {
+  "id": "H05",
+  "zone": "adm",
+  "title": "Looking to Administration",
+  "text": "From the workshop benches across the gardens to the Administration towers.",
+  "kind": "outside",
+  "x": 0.772,
+  "y": 0.597,
+  "image": "img/H05.jpg"
+ },
+ {
+  "id": "H06",
+  "zone": "adm",
+  "title": "Administration, along the glass",
+  "text": "A row of desks follows the full length of the curtain wall.",
+  "kind": "inside",
+  "x": 0.9873,
+  "y": 0.4609,
+  "image": "img/H06.jpg"
+ },
+ {
+  "id": "H07",
+  "zone": "adm",
+  "title": "Administration workspace",
+  "text": "One open floor of shared desks beside a long glass wall.",
+  "kind": "inside",
+  "x": 0.8957,
+  "y": 0.4365,
+  "image": "img/H07.jpg"
+ },
+ {
+  "id": "H08",
+  "zone": "adm",
+  "title": "Administration, floor by floor",
+  "text": "Lift the building apart and look at each floor on its own.",
+  "kind": "model",
+  "x": 0.925,
+  "y": 0.405,
+  "special": "admin"
+ },
+ {
+  "id": "H09",
+  "zone": "res",
+  "title": "Research hall",
+  "text": "A long, low building between the forum and the pavilion gardens.",
+  "kind": "outside",
+  "x": 0.6393,
+  "y": 0.4671,
+  "image": "img/H09.jpg"
+ },
+ {
+  "id": "H10",
+  "zone": "res",
+  "title": "Research lab",
+  "text": "Continuous workbenches run along both sides of a glazed core.",
+  "kind": "inside",
+  "x": 0.676,
+  "y": 0.3386,
+  "image": "img/H10.jpg"
+ },
+ {
+  "id": "H11",
+  "zone": "proto",
+  "title": "Prototyping, open ground floor",
+  "text": "Workbenches look straight out to the gardens and the forum.",
+  "kind": "inside",
+  "x": 0.5289,
+  "y": 0.5811,
+  "image": "img/H11.jpg"
+ },
+ {
+  "id": "H12",
+  "zone": "proto",
+  "title": "Prototyping from the gardens",
+  "text": "A long glazed workshop floor carries a cluster of stepped towers.",
+  "kind": "outside",
+  "x": 0.892,
+  "y": 0.6508,
+  "image": "img/H12.jpg"
+ },
+ {
+  "id": "H13",
+  "zone": "proto",
+  "title": "Prototyping hall",
+  "text": "The largest hall on the campus, laid out as rows of workbenches.",
+  "kind": "inside",
+  "x": 0.5935,
+  "y": 0.675,
+  "image": "img/H13.jpg"
+ },
+ {
+  "id": "H14",
+  "zone": "dock",
+  "title": "Truck yard",
+  "text": "Marked bays where trucks arrive, turn and unload.",
+  "kind": "outside",
+  "x": 0.4791,
+  "y": 0.9563,
+  "image": "img/H14.jpg"
+ },
+ {
+  "id": "H15",
+  "zone": "dock",
+  "title": "Loading bays",
+  "text": "Trailers line up beside the halls for loading and unloading.",
+  "kind": "outside",
+  "x": 0.5661,
+  "y": 0.8645,
+  "image": "img/H15.jpg"
+ },
+ {
+  "id": "H16",
+  "zone": "feed",
+  "title": "Feedstock from the west road",
+  "text": "The straw store seen from the ring road, with bales behind the glass.",
+  "kind": "outside",
+  "x": 0.0418,
+  "y": 0.7361,
+  "image": "img/H16.jpg"
+ },
+ {
+  "id": "H17",
+  "zone": "feed",
+  "title": "Feedstock, east side",
+  "text": "A deep roof overhang shelters the long facade by the service road.",
+  "kind": "outside",
+  "x": 0.3774,
+  "y": 0.6627,
+  "image": "img/H17.jpg"
+ },
+ {
+  "id": "H18",
+  "zone": "feed",
+  "title": "Feedstock store",
+  "text": "Rice-straw bales wait on two-level racks before they are processed.",
+  "kind": "inside",
+  "x": 0.2043,
+  "y": 0.8156,
+  "image": "img/H18.jpg"
+ },
+ {
+  "id": "H19",
+  "zone": "hub",
+  "title": "Hub gardens",
+  "text": "Trees and a small lit pavilion on the west side of the public hub.",
+  "kind": "outside",
+  "x": 0.0487,
+  "y": 0.4793,
+  "image": "img/H19.jpg"
+ },
+ {
+  "id": "H20",
+  "zone": "hub",
+  "title": "Hub at the forum",
+  "text": "The hub meets the forum under a deep overhang.",
+  "kind": "outside",
+  "x": 0.3806,
+  "y": 0.5068,
+  "image": "img/H20.jpg"
+ },
+ {
+  "id": "H21",
+  "zone": "hub",
+  "title": "Hub lounge",
+  "text": "A place to sit on the ground floor, wrapped in a curved glass wall.",
+  "kind": "inside",
+  "x": 0.2316,
+  "y": 0.1746,
+  "image": "img/H21.jpg"
+ },
+ {
+  "id": "H23",
+  "zone": "pav",
+  "title": "North-east pavilions",
+  "text": "Small timber pavilions with warm windows, set among the trees.",
+  "kind": "outside",
+  "x": 0.502,
+  "y": 0.2653,
+  "image": "img/H23.jpg"
+ },
+ {
+  "id": "H24",
+  "zone": "pav",
+  "title": "East pavilion court",
+  "text": "Pavilions share a court with straw ropes, bales and a silo.",
+  "kind": "outside",
+  "x": 0.7401,
+  "y": 0.4732,
+  "image": "img/H24.jpg"
+ },
+ {
+  "id": "H25",
+  "zone": "pav",
+  "title": "South-east parking",
+  "text": "Parking bays between lawns and paths, beside the pavilion gardens.",
+  "kind": "outside",
+  "x": 0.898,
+  "y": 0.7147,
+  "image": "img/H25.jpg"
+ },
+ {
+  "id": "H26",
+  "zone": "pav",
+  "title": "South pavilion court",
+  "text": "A timber pavilion glows beside the garden path.",
+  "kind": "outside",
+  "x": 0.676,
+  "y": 0.9012,
+  "image": "img/H26.jpg"
+ },
+ {
+  "id": "C09",
+  "zone": "forum",
+  "title": "Forum and its towers",
+  "text": "The octagonal steps with the buildings that frame them.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C09.jpg"
+ },
+ {
+  "id": "C10",
+  "zone": "forum",
+  "title": "Forum from above",
+  "text": "Every main path on the campus ends at these steps.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C10.jpg"
+ },
+ {
+  "id": "C04",
+  "zone": "forum",
+  "title": "An evening at the forum",
+  "text": "People gather where the paths meet.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C04.jpg"
+ },
+ {
+  "id": "C08",
+  "zone": "dock",
+  "title": "Truck yard from above",
+  "text": "Trailers wait beside the halls while work goes on inside.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C08.jpg"
+ },
+ {
+  "id": "C07",
+  "zone": "campus",
+  "title": "The campus from above",
+  "text": "Stepped roofs, planted courts and glowing paths, seen as one place.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C07.jpg"
+ },
+ {
+  "id": "C11",
+  "zone": "campus",
+  "title": "Between the buildings",
+  "text": "Terraces step down on both sides of a sunken passage.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C11.jpg"
+ },
+ {
+  "id": "C18",
+  "zone": "campus",
+  "title": "Across the roofs",
+  "text": "Octagonal rooms rise out of the roof terraces.",
+  "kind": "outside",
+  "pin": false,
+  "image": "img/C18.jpg"
+ }
+]

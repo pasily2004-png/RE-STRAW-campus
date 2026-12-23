@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RE:STRAW campus</title>
+<meta name="claude:search" content="Interactive presentation of RE:STRAW, a rice-straw innovation campus. Press play to watch the campus build itself in 3D, then click numbered points on a glowing night master plan to open renders of each place, lift the Administration building apart floor by floor, take a walkthrough, and explore the L-system algorithm behind the form.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hdr" hidden>
+  <button class="brand" id="btnHome" title="Back to the master plan">RE:STRAW</button>
+  <nav id="tabs" aria-label="Sections">
+    <button data-go="plan" class="tab">Master plan</button>
+    <button data-go="views" class="tab">Campus views</button>
+    <button data-go="admin" class="tab">Administration</button>
+    <button data-go="walk" class="tab">Walkthrough</button>
+    <button data-go="algo" class="tab">Algorithm</button>
+    <button data-go="build" class="tab">Build again</button>
+  </nav>
+  <button id="btnHelp" class="icon" aria-label="How to explore">?</button>
+</header>
+
+<main>
+<section id="s-intro" class="screen active">
+  <div class="intro-bg" aria-hidden="true"></div>
+  <div class="intro-inner">
+    <h1>RE:STRAW</h1>
+    <p class="tag">Growing from waste</p>
+    <button id="btnPlay" class="play"><span class="tri" aria-hidden="true"></span>Play</button>
+    <p class="hint"><button id="btnStraight" class="link">Go straight to the master plan</button></p>
+  </div>
+</section>
+
+<!-- One 3D canvas, shared by the build, Administration and walkthrough screens (m3d/m3d.js) -->
+<div id="stage3d" aria-hidden="true"></div>
+<div id="load3d" hidden>Loading the 3D model</div>
+
+<section id="s-build" class="screen">
+  <div id="buildPlan" hidden><img alt="Master plan of the campus" id="buildImg"></div>
+  <div class="build-ui">
+    <div id="buildCaption" aria-live="polite"></div>
+    <button id="btnSkip" class="ghost">Skip to the master plan</button>
+  </div>
+</section>
+
+<section id="s-plan" class="screen">
+  <div id="planFrame"><div id="planWrap"><img id="planImg" alt="Master plan of the campus at night"><div id="pins"></div></div></div>
+  <div id="tip"></div>
+  <div class="plan-legend">
+    <span><i class="d outside"></i>Outside</span><span><i class="d inside"></i>Inside</span><span id="legModel"><i class="d model"></i>3D model</span>
+  </div>
+</section>
+
+<section id="s-viewer" class="screen">
+  <div id="vStage"><div id="vPan"><img id="vImg" alt="" draggable="false"></div>
+    <div class="vhint" id="vHint">Drag to look around, scroll to zoom</div></div>
+  <aside id="vSide">
+    <button id="vBack" class="ghost">Back to the master plan</button>
+    <div class="zone" id="vZone"></div>
+    <h2 id="vTitle"></h2><p id="vText"></p>
+    <div id="vThumbs"></div>
+    <div class="vnav"><button id="vPrev" class="ghost">Previous</button><span id="vNum"></span><button id="vNext" class="ghost">Next</button></div>
+  </aside>
+</section>
+
+<section id="s-admin" class="screen has3d">
+  <div class="hole" id="aHole"><div id="a3d"></div><div id="aPlan" hidden><img id="aPlanImg" alt="" draggable="false"></div></div>
+  <aside id="aSide">
+    <button id="aBack" class="ghost">Back to the master plan</button>
+    <h2>Administration, floor by floor</h2>
+    <p id="aMsg"></p>
+    <div id="aBtns" role="group" aria-label="Floor"></div>
+    <label class="rng" id="aRange">Lift the floors apart<input type="range" id="aT" min="0" max="100" value="100"></label>
+    <button id="aView" class="ghost" hidden>Show the drawn plan</button>
+    <p class="muted" id="aTip">Drag to turn the building, scroll to zoom.</p>
+  </aside>
+</section>
+
+<section id="s-walk" class="screen has3d">
+  <div class="hole"></div>
+  <aside id="wSide">
+    <h2>Walkthrough</h2>
+    <p>A walk through the campus at eye level that ends high above the site.</p>
+    <ol id="chapters"></ol>
+  </aside>
+  <div id="wBar">
+    <button id="wPlay" class="play small">Play</button>
+    <input type="range" id="wT" min="0" max="1000" value="0" aria-label="Position in the walk">
+    <span id="wCap"></span>
+  </div>
+</section>
+
+<section id="s-algo" class="screen"><iframe id="algoFrame" title="How the algorithm works"></iframe></section>
+</main>
+
+<div id="guide" hidden role="dialog" aria-modal="true" aria-labelledby="gT">
+  <div class="guide-box">
+    <h3 id="gT">How to explore</h3>
+    <ul>
+      <li>Click a numbered point on the plan to see that place.</li>
+      <li>Drag and scroll inside a picture to look closer.</li>
+      <li>Use the arrow keys to move between places, and Esc to return to the plan.</li>
+    </ul>
+    <button id="guideOk" class="play small">Start exploring</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
